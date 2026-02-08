@@ -1,0 +1,5 @@
+echo "Name:Diya Priyananda.v"
+echo "Roll no:23"
+echo "Class:EV4"
+echo "Date:$(date '+%d-%m-%Y')"
+echo "Tiime:$(date '+%H:%M:%S')"
